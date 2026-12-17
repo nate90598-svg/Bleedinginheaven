@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "bleedinginheaven",
+	"version": "${version}",
+	"name": "Bleedinginheaven",
+	"description": "/lockplayer <player> <seconds>",
+	"authors": ["bleedinginheaven"],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["bleedinginheaven.BleedingInHeaven"],
+		"client": ["bleedinginheaven.client.BleedingInHeavenClient"]
+	},
+	"mixins": [
+		{
+			"config": "bleedinginheaven.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

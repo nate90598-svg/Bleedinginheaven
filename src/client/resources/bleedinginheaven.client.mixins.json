@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "bleedinginheaven.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": ["KeyboardHandlerMixin", "MouseHandlerMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
